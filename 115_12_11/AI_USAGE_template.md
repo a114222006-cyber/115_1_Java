@@ -67,7 +67,7 @@ print(label, source.getSamples());
 
 不得使用 instanceof 或強制型態轉換，也不可修改探測車狀態。若未提供講義 C，請標註自訂的示範數值。每題提供完整程式及預期結果，並透過 SampleReportDemo 與 SampleOverloadDemo 進行驗證。若發生錯誤，請先檢查方法簽名、程式版本及檔案路徑，再提出最小修正方式。
 
-## 四、AI 對話與驗證截圖
+## 四、AI 對話與驗證截圖 prompt terminal
 ![1](https://picgocloud.com/m/vgrf38qv/ac98b25b-8c12-4f0a-9264-4392f85cbdb4.png)
 ![2](https://picgocloud.com/m/vgrf38qv/3707da09-28a7-4793-943d-318a1cfd6452.png)
 ![3](https://picgocloud.com/m/vgrf38qv/6231d07e-997d-44cb-ab2f-5644de1e6fd3.png)
@@ -79,24 +79,5 @@ print(label, source.getSamples());
 ![9](https://picgocloud.com/m/vgrf38qv/9e689b99-fb2e-4c1b-af69-68f40333f90f.png)
 ![10](https://picgocloud.com/m/vgrf38qv/c652cf05-6682-4fd8-aa1d-230f6fd6c564.png)
 
-### prompt
 
-![TODO1 — SampleReport.java](圖片網址)
-
-![TODO2 — SampleReportDemo.java](圖片網址)
-
-![TODO3 — SampleReport.java](圖片網址)
-
-![TODO4 — SampleOverloadDemo.java](圖片網址)
-
-
-### terminal
-
-![TODO1 — Rover 版報表](圖片網址)
-
-![TODO2 — 舊報表修正](圖片網址)
-
-![TODO3 — 方法轉交驗證](圖片網址)
-
-![TODO4 — 六種過載比較](圖片網址)
 
